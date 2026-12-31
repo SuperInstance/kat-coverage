@@ -1,0 +1,4122 @@
+{
+  "schema": "kat-coverage-report/v1",
+  "generator": "kat-coverage 0.1.0",
+  "suite_id": "spasim-gpu-spec/v1",
+  "case_count": 10,
+  "dimensions": [
+    {
+      "id": "n/cong-mod2",
+      "param": "n",
+      "kind": "congruence",
+      "modulus": 2,
+      "total_classes": 2,
+      "covered_classes": 1,
+      "blind_classes": 1,
+      "score_bps": 5000,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n ≡ 0 (mod 2)",
+          "covered": true,
+          "case_count": 10,
+          "severity": "interior",
+          "witness": "n ≡ 0 (mod 2): 10/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 1 (mod 2)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 1 (mod 2): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1,
+            "seed": 843162364213405085,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n/cong-mod4",
+      "param": "n",
+      "kind": "congruence",
+      "modulus": 4,
+      "total_classes": 4,
+      "covered_classes": 1,
+      "blind_classes": 3,
+      "score_bps": 2500,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n ≡ 0 (mod 4)",
+          "covered": true,
+          "case_count": 10,
+          "severity": "interior",
+          "witness": "n ≡ 0 (mod 4): 10/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 1 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 1 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1,
+            "seed": 3806882459914341323,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 2 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 2 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2,
+            "seed": 3448877668230501429,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 3 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 3 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 3,
+            "seed": 1286115131691059577,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n/cong-mod8",
+      "param": "n",
+      "kind": "congruence",
+      "modulus": 8,
+      "total_classes": 8,
+      "covered_classes": 2,
+      "blind_classes": 6,
+      "score_bps": 2500,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n ≡ 0 (mod 8)",
+          "covered": true,
+          "case_count": 9,
+          "severity": "interior",
+          "witness": "n ≡ 0 (mod 8): 9/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 1 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 1 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1,
+            "seed": 1405313051440599271,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 2 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 2 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2,
+            "seed": 916218071699969799,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 3 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 3 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 3,
+            "seed": 2646665592299561067,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 4 (mod 8)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "n ≡ 4 (mod 8): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 5 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 5 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 5,
+            "seed": 3654249120169279639,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 6 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 6 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 6,
+            "seed": 4282296821067803767,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 7 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 7 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 7,
+            "seed": 415491960246667119,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n/cong-mod16",
+      "param": "n",
+      "kind": "congruence",
+      "modulus": 16,
+      "total_classes": 16,
+      "covered_classes": 2,
+      "blind_classes": 14,
+      "score_bps": 1250,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n ≡ 0 (mod 16)",
+          "covered": true,
+          "case_count": 9,
+          "severity": "interior",
+          "witness": "n ≡ 0 (mod 16): 9/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 1 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 1 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1,
+            "seed": 3132104701600301235,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 10 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 10 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 10,
+            "seed": 3790560292191975959,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 11 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 11 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 11,
+            "seed": 161342840370747675,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 12 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 12 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 12,
+            "seed": 618668166474039539,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 13 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 13 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 13,
+            "seed": 2875397663971297089,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 14 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 14 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 14,
+            "seed": 3534075168824182303,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 15 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 15 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 15,
+            "seed": 482660434531819713,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 2 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 2 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2,
+            "seed": 2135596853660476265,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 3 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 3 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 3,
+            "seed": 4503885780215383425,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 4 (mod 16)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "n ≡ 4 (mod 16): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ≡ 5 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 5 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 5,
+            "seed": 2624580426282536107,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 6 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 6 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 6,
+            "seed": 3165250654300808549,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 7 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 7 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 7,
+            "seed": 3033295271684368071,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 8 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 8 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 8,
+            "seed": 2051754773667617635,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ≡ 9 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ≡ 9 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 9,
+            "seed": 3284956479846638953,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n/edges",
+      "param": "n",
+      "kind": "edges",
+      "modulus": null,
+      "total_classes": 34,
+      "covered_classes": 5,
+      "blind_classes": 29,
+      "score_bps": 1470,
+      "max_severity": "edge",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n = 1 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 1 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1,
+            "seed": 2715737229651817025,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 1023 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 1023 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1023,
+            "seed": 4385039370402943791,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 1024 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 1024 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1024,
+            "seed": 867703248666012781,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 1025 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 1025 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 1025,
+            "seed": 3404198037672799669,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 127 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 127 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 127,
+            "seed": 3763747653528488965,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 128 (size edge)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "edge",
+          "witness": "n = 128 (size edge): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n = 129 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 129 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 129,
+            "seed": 432413652070272885,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 15 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 15 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 15,
+            "seed": 2874250717406051275,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 16 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 16 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 16,
+            "seed": 3431551214103413351,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 17 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 17 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 17,
+            "seed": 4187492488896311825,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 2 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 2 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2,
+            "seed": 2862699207925335189,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 2047 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 2047 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2047,
+            "seed": 4207379154213638731,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 2048 (size edge)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "edge",
+          "witness": "n = 2048 (size edge): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n = 2049 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 2049 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2049,
+            "seed": 529752740281328349,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 255 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 255 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 255,
+            "seed": 1061383498119852833,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 256 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 256 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 256,
+            "seed": 4066956648031326573,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 257 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 257 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 257,
+            "seed": 1991765418610725557,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 3 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 3 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 3,
+            "seed": 3548707997043441531,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 31 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 31 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 31,
+            "seed": 2821716707097079257,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 32 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 32 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 32,
+            "seed": 3112069652977180325,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 33 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 33 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 33,
+            "seed": 4229538635827335891,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 4 (size edge)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "edge",
+          "witness": "n = 4 (size edge): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n = 4095 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 4095 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 4095,
+            "seed": 3776315320047922797,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 4096 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 4096 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 4096,
+            "seed": 3514253376071834681,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 5 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 5 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 5,
+            "seed": 73896182090029159,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 511 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 511 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 511,
+            "seed": 264474978799172177,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 512 (size edge)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "edge",
+          "witness": "n = 512 (size edge): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n = 513 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 513 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 513,
+            "seed": 149619042940377127,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 63 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 63 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 63,
+            "seed": 1027124024984969923,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 64 (size edge)",
+          "covered": true,
+          "case_count": 4,
+          "severity": "edge",
+          "witness": "n = 64 (size edge): 4/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n = 65 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 65 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 65,
+            "seed": 2414859355753207743,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 7 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 7 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 7,
+            "seed": 2763871128891195149,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 8 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 8 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 8,
+            "seed": 4020013900928810213,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n = 9 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "n = 9 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 9,
+            "seed": 2768873739613106927,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "n/magnitude",
+      "param": "n",
+      "kind": "magnitude",
+      "modulus": null,
+      "total_classes": 4,
+      "covered_classes": 2,
+      "blind_classes": 2,
+      "score_bps": 5000,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "n ∈ [1, 1024] (magnitude tiny)",
+          "covered": true,
+          "case_count": 9,
+          "severity": "interior",
+          "witness": "n ∈ [1, 1024] (magnitude tiny): 9/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ∈ [1025, 2048] (magnitude small)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "n ∈ [1025, 2048] (magnitude small): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "n ∈ [2049, 3072] (magnitude medium)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ∈ [2049, 3072] (magnitude medium): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 2560,
+            "seed": 1535610727597795959,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "n ∈ [3073, 4096] (magnitude large)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "n ∈ [3073, 4096] (magnitude large): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "n",
+            "value": 3584,
+            "seed": 1367552100231509725,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/cong-mod2",
+      "param": "ticks",
+      "kind": "congruence",
+      "modulus": 2,
+      "total_classes": 2,
+      "covered_classes": 1,
+      "blind_classes": 1,
+      "score_bps": 5000,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks ≡ 0 (mod 2)",
+          "covered": true,
+          "case_count": 10,
+          "severity": "interior",
+          "witness": "ticks ≡ 0 (mod 2): 10/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 1 (mod 2)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 1 (mod 2): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1,
+            "seed": 1949975025281736685,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/cong-mod4",
+      "param": "ticks",
+      "kind": "congruence",
+      "modulus": 4,
+      "total_classes": 4,
+      "covered_classes": 2,
+      "blind_classes": 2,
+      "score_bps": 5000,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks ≡ 0 (mod 4)",
+          "covered": true,
+          "case_count": 9,
+          "severity": "interior",
+          "witness": "ticks ≡ 0 (mod 4): 9/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 1 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 1 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1,
+            "seed": 3011093479341010573,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 2 (mod 4)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "ticks ≡ 2 (mod 4): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 3 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 3 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 3,
+            "seed": 4389796972916014779,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/cong-mod8",
+      "param": "ticks",
+      "kind": "congruence",
+      "modulus": 8,
+      "total_classes": 8,
+      "covered_classes": 3,
+      "blind_classes": 5,
+      "score_bps": 3750,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks ≡ 0 (mod 8)",
+          "covered": true,
+          "case_count": 4,
+          "severity": "interior",
+          "witness": "ticks ≡ 0 (mod 8): 4/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 1 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 1 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1,
+            "seed": 3474391411471297521,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 2 (mod 8)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "ticks ≡ 2 (mod 8): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 3 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 3 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 3,
+            "seed": 3259341551772801133,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 4 (mod 8)",
+          "covered": true,
+          "case_count": 5,
+          "severity": "interior",
+          "witness": "ticks ≡ 4 (mod 8): 5/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 5 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 5 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 5,
+            "seed": 372554758919772921,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 6 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 6 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 6,
+            "seed": 331349344673767561,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 7 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 7 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 7,
+            "seed": 619351685136050921,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/cong-mod16",
+      "param": "ticks",
+      "kind": "congruence",
+      "modulus": 16,
+      "total_classes": 16,
+      "covered_classes": 3,
+      "blind_classes": 13,
+      "score_bps": 1875,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks ≡ 0 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 0 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16,
+            "seed": 2038056200434857055,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 1 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 1 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1,
+            "seed": 1947244853188713915,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 10 (mod 16)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "ticks ≡ 10 (mod 16): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 11 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 11 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 11,
+            "seed": 1591471015447551589,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 12 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 12 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 12,
+            "seed": 2450526079635954017,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 13 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 13 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 13,
+            "seed": 82237153081046857,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 14 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 14 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 14,
+            "seed": 571220725703106699,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 15 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 15 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 15,
+            "seed": 3609101420699604271,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 2 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 2 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2,
+            "seed": 1026719787780706101,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 3 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 3 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 3,
+            "seed": 894764405164265623,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 4 (mod 16)",
+          "covered": true,
+          "case_count": 5,
+          "severity": "interior",
+          "witness": "ticks ≡ 4 (mod 16): 5/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 5 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 5 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 5,
+            "seed": 2871370442383494339,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 6 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 6 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 6,
+            "seed": 4608752005567761721,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 7 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 7 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 7,
+            "seed": 4267830281896370449,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ≡ 8 (mod 16)",
+          "covered": true,
+          "case_count": 4,
+          "severity": "interior",
+          "witness": "ticks ≡ 8 (mod 16): 4/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ≡ 9 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ≡ 9 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 9,
+            "seed": 3793128269778336793,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/edges",
+      "param": "ticks",
+      "kind": "edges",
+      "modulus": null,
+      "total_classes": 93,
+      "covered_classes": 0,
+      "blind_classes": 93,
+      "score_bps": 0,
+      "max_severity": "edge",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks = 1 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1,
+            "seed": 27814028573757861,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1023 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1023 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1023,
+            "seed": 1326832345405616483,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1024 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1024 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1024,
+            "seed": 3661231403226233633,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1025 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1025 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1025,
+            "seed": 2976550503251696921,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1048575 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1048575 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1048575,
+            "seed": 2675663239704083617,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1048576 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1048576 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1048576,
+            "seed": 1069550371188169453,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1048577 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1048577 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1048577,
+            "seed": 3606045160194956341,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1073741823 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1073741823 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1073741823,
+            "seed": 3165613688515289865,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1073741824 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1073741824 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1073741824,
+            "seed": 4223807420274694627,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 1073741825 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 1073741825 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1073741825,
+            "seed": 1707979000407688893,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 127 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 127 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 127,
+            "seed": 4152905226339180889,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 128 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 128 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 128,
+            "seed": 2772573434135388785,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 129 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 129 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 129,
+            "seed": 345322430910253737,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 131071 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 131071 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 131071,
+            "seed": 4445428989666356071,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 131072 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 131072 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 131072,
+            "seed": 2346900679530002787,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 131073 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 131073 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 131073,
+            "seed": 4560284925525151121,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 134217727 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 134217727 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 134217727,
+            "seed": 2474581166464260059,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 134217728 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 134217728 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 134217728,
+            "seed": 3413800515019817967,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 134217729 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 134217729 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 134217729,
+            "seed": 4508921688686229695,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 15 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 15 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 15,
+            "seed": 78164245524201471,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16,
+            "seed": 3858614954793701739,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16383 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16383 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16383,
+            "seed": 1908068247702237847,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16384 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16384 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16384,
+            "seed": 3431667079314487405,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16385 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16385 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16385,
+            "seed": 3466820003719566243,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16777215 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16777215 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16777215,
+            "seed": 2661048444703182199,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16777216 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16777216 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16777216,
+            "seed": 3394842297467611299,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 16777217 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 16777217 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 16777217,
+            "seed": 879013877600605565,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 17 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 17 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 17,
+            "seed": 256975195172983749,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2,
+            "seed": 4349147101121044697,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2047 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2047 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2047,
+            "seed": 1596398772164486447,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2048 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2048 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2048,
+            "seed": 3859660125935533963,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2049 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2049 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2049,
+            "seed": 1706154103426639521,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2097151 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2097151 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2097151,
+            "seed": 4025778069471621075,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2097152 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2097152 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2097152,
+            "seed": 2350334874583865215,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2097153 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2097153 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2097153,
+            "seed": 4010664247573734669,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2147483647 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2147483647 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2147483647,
+            "seed": 4503383273652826815,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2147483648 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2147483648 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2147483648,
+            "seed": 4012844316458616187,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 2147483649 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 2147483649 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2147483649,
+            "seed": 3747212551176378085,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 255 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 255 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 255,
+            "seed": 4364069162184309029,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 256 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 256 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 256,
+            "seed": 4331925200675841457,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 257 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 257 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 257,
+            "seed": 1904674197450706409,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 262143 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 262143 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 262143,
+            "seed": 4393689909472320753,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 262144 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 262144 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 262144,
+            "seed": 3699123888620372819,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 262145 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 262145 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 262145,
+            "seed": 3675473411967597661,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 268435455 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 268435455 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 268435455,
+            "seed": 2821982104819014979,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 268435456 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 268435456 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 268435456,
+            "seed": 308824396527980359,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 268435457 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 268435457 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 268435457,
+            "seed": 4517072591280121917,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 3 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 3 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 3,
+            "seed": 284539697123040783,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 31 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 31 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 31,
+            "seed": 4360050974962381965,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 32 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 32 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 32,
+            "seed": 1344041339832275481,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 32767 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 32767 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 32767,
+            "seed": 32306072280409965,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 32768 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 32768 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 32768,
+            "seed": 2227491995241479685,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 32769 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 32769 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 32769,
+            "seed": 2493123760523717787,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 33 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 33 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 33,
+            "seed": 2728739343440927751,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 33554431 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 33554431 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 33554431,
+            "seed": 837939913377095681,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 33554432 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 33554432 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 33554432,
+            "seed": 35789091394783149,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 33554433 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 33554433 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 33554433,
+            "seed": 2654698362909212155,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4,
+            "seed": 284310354563762693,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4095 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4095 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4095,
+            "seed": 1581835839974729505,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4096 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4096 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4096,
+            "seed": 4587408989886203245,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4097 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4097 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4097,
+            "seed": 2512217760465602229,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4194303 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4194303 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4194303,
+            "seed": 7098102730119669,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4194304 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4194304 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4194304,
+            "seed": 1829981095322201543,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4194305 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4194305 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4194305,
+            "seed": 1514382892211893793,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 4294967295 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 4294967295 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 4294967295,
+            "seed": 2380310709819152049,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 5 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 5 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 5,
+            "seed": 549942119846000795,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 511 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 511 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 511,
+            "seed": 1091149617991924581,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 512 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 512 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 512,
+            "seed": 2732837104191519697,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 513 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 513 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 513,
+            "seed": 3811636435438961195,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 524287 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 524287 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 524287,
+            "seed": 3046521351596762929,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 524288 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 524288 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 524288,
+            "seed": 917678448684124281,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 524289 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 524289 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 524289,
+            "seed": 215504227861222179,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 536870911 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 536870911 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 536870911,
+            "seed": 717755250806868277,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 536870912 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 536870912 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 536870912,
+            "seed": 570793272533350113,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 536870913 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 536870913 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 536870913,
+            "seed": 4136263293509659247,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 63 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 63 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 63,
+            "seed": 1072555745611235111,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 64 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 64 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 64,
+            "seed": 1705352533098079609,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 65 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 65 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 65,
+            "seed": 2788778619766959667,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 65535 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 65535 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 65535,
+            "seed": 3790740913849897519,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 65536 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 65536 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 65536,
+            "seed": 1058241660265212891,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 65537 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 65537 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 65537,
+            "seed": 372232871147106549,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 67108863 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 67108863 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 67108863,
+            "seed": 280360969649841897,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 67108864 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 67108864 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 67108864,
+            "seed": 3946374805626298407,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 67108865 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 67108865 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 67108865,
+            "seed": 2397272697905637269,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 7 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 7 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 7,
+            "seed": 252166393055295121,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8,
+            "seed": 1632498185259087225,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8191 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8191 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8191,
+            "seed": 3240069434338080907,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8192 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8192 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8192,
+            "seed": 3574678571745285143,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8193 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8193 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8193,
+            "seed": 519582616891044293,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8388607 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8388607 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8388607,
+            "seed": 2570677399554431993,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8388608 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8388608 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8388608,
+            "seed": 3936404904808751729,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 8388609 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 8388609 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 8388609,
+            "seed": 1723020658813603395,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks = 9 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "ticks = 9 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 9,
+            "seed": 2715924271927967283,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticks/magnitude",
+      "param": "ticks",
+      "kind": "magnitude",
+      "modulus": null,
+      "total_classes": 4,
+      "covered_classes": 1,
+      "blind_classes": 3,
+      "score_bps": 2500,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "ticks ∈ [1, 1073741823] (magnitude tiny)",
+          "covered": true,
+          "case_count": 10,
+          "severity": "interior",
+          "witness": "ticks ∈ [1, 1073741823] (magnitude tiny): 10/10 cases",
+          "fill": null
+        },
+        {
+          "label": "ticks ∈ [1073741824, 2147483646] (magnitude small)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ∈ [1073741824, 2147483646] (magnitude small): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 1610612735,
+            "seed": 4335099999407444083,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ∈ [2147483647, 3221225469] (magnitude medium)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ∈ [2147483647, 3221225469] (magnitude medium): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 2684354558,
+            "seed": 2253195574577644293,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "ticks ∈ [3221225470, 4294967295] (magnitude large)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "ticks ∈ [3221225470, 4294967295] (magnitude large): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "ticks",
+            "value": 3758096382,
+            "seed": 1389048774368569311,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u/cong-mod2",
+      "param": "u",
+      "kind": "congruence",
+      "modulus": 2,
+      "total_classes": 2,
+      "covered_classes": 2,
+      "blind_classes": 0,
+      "score_bps": 10000,
+      "max_severity": null,
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u ≡ 0 (mod 2)",
+          "covered": true,
+          "case_count": 3,
+          "severity": "interior",
+          "witness": "u ≡ 0 (mod 2): 3/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 1 (mod 2)",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "u ≡ 1 (mod 2): 7/10 cases",
+          "fill": null
+        }
+      ]
+    },
+    {
+      "id": "u/cong-mod4",
+      "param": "u",
+      "kind": "congruence",
+      "modulus": 4,
+      "total_classes": 4,
+      "covered_classes": 2,
+      "blind_classes": 2,
+      "score_bps": 5000,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u ≡ 0 (mod 4)",
+          "covered": true,
+          "case_count": 3,
+          "severity": "interior",
+          "witness": "u ≡ 0 (mod 4): 3/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 1 (mod 4)",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "u ≡ 1 (mod 4): 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 2 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 2 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2,
+            "seed": 746407576496912403,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 3 (mod 4)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 3 (mod 4): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 3,
+            "seed": 881869324446978871,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u/cong-mod8",
+      "param": "u",
+      "kind": "congruence",
+      "modulus": 8,
+      "total_classes": 8,
+      "covered_classes": 2,
+      "blind_classes": 6,
+      "score_bps": 2500,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u ≡ 0 (mod 8)",
+          "covered": true,
+          "case_count": 3,
+          "severity": "interior",
+          "witness": "u ≡ 0 (mod 8): 3/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 1 (mod 8)",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "u ≡ 1 (mod 8): 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 2 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 2 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2,
+            "seed": 748937955430040939,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 3 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 3 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 3,
+            "seed": 4179394327599350543,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 4 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 4 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4,
+            "seed": 1209883655340894707,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 5 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 5 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 5,
+            "seed": 891065098281201083,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 6 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 6 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 6,
+            "seed": 622372886008744923,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 7 (mod 8)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 7 (mod 8): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 7,
+            "seed": 61933471411912883,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u/cong-mod16",
+      "param": "u",
+      "kind": "congruence",
+      "modulus": 16,
+      "total_classes": 16,
+      "covered_classes": 3,
+      "blind_classes": 13,
+      "score_bps": 1875,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u ≡ 0 (mod 16)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "u ≡ 0 (mod 16): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 1 (mod 16)",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "u ≡ 1 (mod 16): 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 10 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 10 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 10,
+            "seed": 2184735873690332117,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 11 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 11 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 11,
+            "seed": 2165133067483217395,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 12 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 12 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 12,
+            "seed": 4322091107211179505,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 13 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 13 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 13,
+            "seed": 1209853880203907925,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 14 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 14 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 14,
+            "seed": 3223743244280076711,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 15 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 15 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 15,
+            "seed": 671056220497011023,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 2 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 2 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2,
+            "seed": 4417329679318791961,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 3 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 3 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 3,
+            "seed": 4306359664290406885,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 4 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 4 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4,
+            "seed": 2840959186542282035,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 5 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 5 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 5,
+            "seed": 3133554333532969387,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 6 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 6 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 6,
+            "seed": 2771117170502698703,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 7 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 7 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 7,
+            "seed": 1054745197936210501,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ≡ 8 (mod 16)",
+          "covered": true,
+          "case_count": 2,
+          "severity": "interior",
+          "witness": "u ≡ 8 (mod 16): 2/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ≡ 9 (mod 16)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ≡ 9 (mod 16): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 9,
+            "seed": 4014729174070384851,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u/edges",
+      "param": "u",
+      "kind": "edges",
+      "modulus": null,
+      "total_classes": 45,
+      "covered_classes": 3,
+      "blind_classes": 42,
+      "score_bps": 666,
+      "max_severity": "edge",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u = 1 (size edge)",
+          "covered": true,
+          "case_count": 7,
+          "severity": "edge",
+          "witness": "u = 1 (size edge): 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u = 1023 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 1023 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 1023,
+            "seed": 4340230143820791591,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 1024 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 1024 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 1024,
+            "seed": 2881634895594742213,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 1025 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 1025 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 1025,
+            "seed": 1910453431526472621,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 127 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 127 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 127,
+            "seed": 1346312571596318205,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 128 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 128 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 128,
+            "seed": 3380520681786147525,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 129 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 129 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 129,
+            "seed": 2409339217717877933,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 15 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 15 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 15,
+            "seed": 1472238721403249795,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 16 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 16 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 16,
+            "seed": 3727268685519607039,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 16383 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 16383 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 16383,
+            "seed": 4280613178173179675,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 16384 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 16384 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 16384,
+            "seed": 490203160109459553,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 16385 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 16385 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 16385,
+            "seed": 805801363219767303,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 17 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 17 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 17,
+            "seed": 2967856187792627337,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 2 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 2 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2,
+            "seed": 2638827947114510989,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 2047 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 2047 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2047,
+            "seed": 3396875017993222819,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 2048 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 2048 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2048,
+            "seed": 341731268574061375,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 2049 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 2049 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 2049,
+            "seed": 4112168886791443829,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 255 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 255 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 255,
+            "seed": 2058230592416492537,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 256 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 256 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 256,
+            "seed": 328186429899212293,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 257 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 257 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 257,
+            "seed": 3968690984258330605,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 3 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 3 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 3,
+            "seed": 3275665105061118899,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 31 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 31 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 31,
+            "seed": 2523343332401745073,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 32 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 32 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 32,
+            "seed": 3288407164999690333,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 32767 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 32767 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 32767,
+            "seed": 3266810078189382577,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 32768 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 32768 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 32768,
+            "seed": 1901082572935062841,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 32769 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 32769 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 32769,
+            "seed": 111884774610281279,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 33 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 33 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 33,
+            "seed": 1210101560911484523,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 4 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 4 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4,
+            "seed": 1278965229884287641,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 4095 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 4095 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4095,
+            "seed": 976032726205577445,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 4096 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 4096 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4096,
+            "seed": 943888764697109873,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 4097 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 4097 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 4097,
+            "seed": 3128323779899362729,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 5 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 5 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 5,
+            "seed": 4101453449986893983,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 511 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 511 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 511,
+            "seed": 2678481714487929673,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 512 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 512 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 512,
+            "seed": 487137248432687029,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 513 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 513 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 513,
+            "seed": 890575072107933375,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 63 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 63 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 63,
+            "seed": 2468915750190278491,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 64 (size edge)",
+          "covered": true,
+          "case_count": 1,
+          "severity": "edge",
+          "witness": "u = 64 (size edge): 1/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u = 65 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 65 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 65,
+            "seed": 4077726779644481591,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 65535 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 65535 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 65535,
+            "seed": 4597235468148123555,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 7 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 7 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 7,
+            "seed": 4160607085794395301,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 8 (size edge)",
+          "covered": true,
+          "case_count": 2,
+          "severity": "edge",
+          "witness": "u = 8 (size edge): 2/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u = 8191 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 8191 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 8191,
+            "seed": 2223471797893952207,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 8192 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 8192 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 8192,
+            "seed": 3388426027841311947,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 8193 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 8193 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 8193,
+            "seed": 1017728360288626073,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u = 9 (size edge)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "edge",
+          "witness": "u = 9 (size edge): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 9,
+            "seed": 2529836799279812327,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "u/magnitude",
+      "param": "u",
+      "kind": "magnitude",
+      "modulus": null,
+      "total_classes": 4,
+      "covered_classes": 1,
+      "blind_classes": 3,
+      "score_bps": 2500,
+      "max_severity": "interior",
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "u ∈ [1, 16383] (magnitude tiny)",
+          "covered": true,
+          "case_count": 10,
+          "severity": "interior",
+          "witness": "u ∈ [1, 16383] (magnitude tiny): 10/10 cases",
+          "fill": null
+        },
+        {
+          "label": "u ∈ [16384, 32766] (magnitude small)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ∈ [16384, 32766] (magnitude small): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 24575,
+            "seed": 2249493032491816421,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ∈ [32767, 49149] (magnitude medium)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ∈ [32767, 49149] (magnitude medium): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 40958,
+            "seed": 4382002402512438601,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        },
+        {
+          "label": "u ∈ [49150, 65535] (magnitude large)",
+          "covered": false,
+          "case_count": 0,
+          "severity": "interior",
+          "witness": "u ∈ [49150, 65535] (magnitude large): 0/10 cases",
+          "fill": {
+            "kind": "param",
+            "param": "u",
+            "value": 57342,
+            "seed": 1066378112237715553,
+            "note": "add a case setting this param; seed is a deterministic derived suggestion"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mode/values",
+      "param": "mode",
+      "kind": "values",
+      "modulus": null,
+      "total_classes": 3,
+      "covered_classes": 3,
+      "blind_classes": 0,
+      "score_bps": 10000,
+      "max_severity": null,
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "mode = 0",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "mode = 0: 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "mode = 1",
+          "covered": true,
+          "case_count": 2,
+          "severity": "interior",
+          "witness": "mode = 1: 2/10 cases",
+          "fill": null
+        },
+        {
+          "label": "mode = 2",
+          "covered": true,
+          "case_count": 1,
+          "severity": "interior",
+          "witness": "mode = 2: 1/10 cases",
+          "fill": null
+        }
+      ]
+    },
+    {
+      "id": "batched/values",
+      "param": "batched",
+      "kind": "values",
+      "modulus": null,
+      "total_classes": 2,
+      "covered_classes": 2,
+      "blind_classes": 0,
+      "score_bps": 10000,
+      "max_severity": null,
+      "truncated_classes": 0,
+      "classes": [
+        {
+          "label": "batched = false",
+          "covered": true,
+          "case_count": 7,
+          "severity": "interior",
+          "witness": "batched = false: 7/10 cases",
+          "fill": null
+        },
+        {
+          "label": "batched = true",
+          "covered": true,
+          "case_count": 3,
+          "severity": "interior",
+          "witness": "batched = true: 3/10 cases",
+          "fill": null
+        }
+      ]
+    },
+    {
+      "id": "suite/rng-pins",
+      "param": null,
+      "kind": "rng-pins",
+      "modulus": null,
+      "total_classes": 10,
+      "covered_classes": 0,
+      "blind_classes": 10,
+      "score_bps": 0,
+      "max_severity": "advisory",
+      "truncated_classes": 0,
+      "note": "unpinned streams are advisory (never flip the verdict); pin draws-consumed per case to close",
+      "classes": [
+        {
+          "label": "kat01_smoke",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat01_smoke: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat01_smoke",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 381618124759067547,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat02_long",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat02_long: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat02_long",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 4173598278877106759,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat03_batch8",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat03_batch8: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat03_batch8",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 1980209310015561555,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat04_batch64",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat04_batch64: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat04_batch64",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 2955178146301662077,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat05_dense",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat05_dense: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat05_dense",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 1861062840563323217,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat06_sparse",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat06_sparse: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat06_sparse",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 2773112078899513117,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat07_cluster",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat07_cluster: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat07_cluster",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 3846932498317983113,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat08_fast",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat08_fast: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat08_fast",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 3252046192761116957,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat09_min",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat09_min: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat09_min",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 187092164849588171,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        },
+        {
+          "label": "kat10_batch_cluster",
+          "covered": false,
+          "case_count": 0,
+          "severity": "advisory",
+          "witness": "kat10_batch_cluster: no draws-consumed pin (unpinned stream)",
+          "fill": {
+            "kind": "pin",
+            "case_id": "kat10_batch_cluster",
+            "set_field": "rng_draws",
+            "value": 1,
+            "seed": 1883776850981732951,
+            "note": "pin draws-consumed on this existing case (replace with the true count)"
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "dimensions": 21,
+    "blind_interior": 74,
+    "blind_edge": 164,
+    "blind_advisory": 10,
+    "blind_total": 238,
+    "score_bps": 3732,
+    "verdict": "GAPS"
+  }
+}

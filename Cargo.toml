@@ -1,0 +1,19 @@
+[package]
+name = "kat-coverage"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+license = "MIT OR Apache-2.0"
+description = "Zero-dep golden-suite shape-class auditor: given a KAT manifest, report which input shape classes (congruence mod k, size edges, magnitude, alignment, enum values, RNG-stream pins) the goldens cover and which are blind, with deterministic gap-fill suggestions"
+repository = "https://github.com/SuperInstance/kat-coverage"
+documentation = "https://docs.rs/kat-coverage"
+readme = "README.md"
+keywords = ["testing", "kat", "coverage", "fuzz", "audit"]
+categories = ["command-line-utilities", "development-tools::testing"]
+
+[[bin]]
+name = "kat-coverage"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
